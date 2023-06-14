@@ -10,4 +10,4 @@ Követelmény elemzés:
 Megoldási terv:
 - [Osztálydiagram](Osztálydiagram)
 - [Képernyő felület terv](Képernyő felület terv)
-- [Kész játék](Kész játék)
+- [Kész_játék](Kész játék)
